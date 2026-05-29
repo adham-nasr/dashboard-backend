@@ -10,7 +10,7 @@ export const connectDb =  async () => {
     try {
         await mongoose.connect(url,{dbName:config.dbName});
     }catch(e){
-        
+        console.error(e)
         process.exit(-1)
     }
 }
